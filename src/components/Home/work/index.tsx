@@ -23,16 +23,28 @@ const Work = () => {
   const services = [
     {
       icon: "/images/icons/icon-consulting.svg",
-      text: "Blockchain Consulting",
+      text: "Affordable Pricing",
     },
     {
       icon: "/images/icons/icon-blockchain.svg",
-      text: "Blockchain Solutions",
+      text: "On-Time Delivery",
     },
     {
       icon: "/images/icons/icon-Services.svg",
-      text: "Custom Development",
+      text: "Clean & Secure Code",
     },
+    {
+      icon: "/images/icons/icon-Services.svg",
+      text: "Modern Technologies",
+    },
+    {
+      icon: "/images/icons/icon-Services.svg",
+      text: "Client-Focused Approach",
+    },
+    {
+      icon: "/images/icons/icon-Services.svg",
+      text: "Post-Launch Support",
+    },  
   ];
 
   return (
@@ -44,10 +56,10 @@ const Work = () => {
             className="lg:col-span-7 col-span-12"
           >
             <p className="sm:text-28 text-18 text-white">
-              Work with <span className="text-primary">us</span>
+              Why Work With <span className="text-primary">us ?</span>
             </p>
             <h2 className="sm:text-40 text-30 text-white lg:w-full md:w-70% font-medium">
-              We design and develop fast, beautiful, and user-friendly websites for businesses, portfolios, and startups that want to stand out online.
+              We don't just build websites—we grow your digital ecosystem with precision engineering and natural elegance.
             </h2>
             <div className="grid md:grid-cols-2 gap-7 mt-11">
               {services.map((service, index) => (
@@ -68,7 +80,7 @@ const Work = () => {
           <motion.div {...TopAnimation} className="lg:col-span-5 col-span-12">
             <div className="2xl:-mr-40 mt-9 flex justify-center">
               <Image
-                src= {`${getImagePrefix()}images/work/img-work-with-us.png`}
+                src= {`${getImagePrefix()}images/work/service.png`}
                 alt="image"
                 width={600}
                 height={425}

@@ -80,7 +80,7 @@ const Hero = () => {
                 className="bg-primary border border-primary rounded-lg text-21 font-medium hover:bg-transparent hover:text-primary text-darkmode py-2 px-7 z-50"
                 onClick={() => setIsBuyingOpen(true)}
               >
-                Buy Crypto
+                Contact Us
               </button>
               <button
                 className="bg-transparent border border-primary rounded-lg text-21 font-medium hover:bg-primary hover:text-darkmode text-primary py-2 px-7"
@@ -112,12 +112,12 @@ const Hero = () => {
             {...rightAnimation}
             className="col-span-7 lg:block hidden"
           >
-            <div className="ml-20 -mr-64 pr-10">
+            <div className="ml-20 -mr-64 pr-10 mr-2 mt-10">
               <Image
-                src= {`${getImagePrefix()}images/hero/webMobile.png`}
+                src= {`${getImagePrefix()}images/hero/development.png`}
                 alt="Banner"
-                width={1150}
-                height={1150}
+                width={1050}
+                height={1050}
               />
             </div>
           </motion.div>

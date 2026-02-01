@@ -6,69 +6,104 @@ import Image from "next/image";
 import { getImagePrefix } from "@/utils/utils";
 
 const CardSlider = () => {
+
   const settings = {
     autoplay: true,
-    dots: false,
+    dots: true,
     arrows: false,
     infinite: true,
-    autoplaySpeed: 1500,
-    speed: 300,
-    slidesToShow: 4,
+    autoplaySpeed: 2500,
+    speed: 600,
+    slidesToShow: 3,
     slidesToScroll: 1,
     cssEase: "ease-in-out",
     responsive: [
       {
-        breakpoint: 479,
-        settings: {
-          slidesToShow: 1,
-        },
+        breakpoint: 480,
+        settings: { slidesToShow: 1 },
       },
       {
         breakpoint: 992,
-        settings: {
-          slidesToShow: 2,
-        },
+        settings: { slidesToShow: 2 },
       },
       {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 4,
-        },
+        breakpoint: 1200,
+        settings: { slidesToShow: 3 },
       },
     ],
   };
+
   return (
-    <div className="lg:-mt-16 mt-16">
+    <div className="mt-20">
+
+      {/* Section Heading */}
+      <div className="text-center mb-10">
+        <h2 className="text-3xl font-bold text-white">
+          Our Services
+        </h2>
+        <p className="text-gray-400 mt-2">
+          Smart digital solutions to grow your business
+        </p>
+      </div>
+
       <Slider {...settings}>
         {pricedeta.map((item, index) => (
-          <div key={index} className="pr-6">
-            <div className="px-5 py-6 bg-dark_grey bg-opacity-80 rounded-xl">
-              <div className="flex items-center gap-5">
-                <div
-                  className={`${item.background} ${item.padding} rounded-full`}
-                >
+          <div key={index} className="px-4">
+
+            {/* Card */}
+            <div
+              className="bg-dark_grey bg-opacity-70 backdrop-blur-xl 
+              border border-gray-700 rounded-2xl p-6 h-full
+              transition-all duration-300 hover:-translate-y-2 
+              hover:shadow-2xl hover:border-primary"
+            >
+
+              {/* Icon */}
+              <div className="flex justify-center mb-4">
+                <div className={`${item.background} ${item.padding} rounded-full`}>
                   <Image
-                    src= {`${getImagePrefix()}${item.icon}`}
-                    alt="icon"
+                    src={`${getImagePrefix()}${item.icon}`}
+                    alt={item.title}
                     width={item.width}
                     height={item.height}
                   />
                 </div>
-                <p className="text-white text-xs font-normal ">
-                  <span className="text-16 font-bold mr-2">{item.title}</span>
-                  {/*{item.short}*/}
+              </div>
+
+              {/* Content */}
+              <div className="text-center">
+
+                <h3 className="text-lg font-bold text-white mb-2">
+                  {item.title}
+                </h3>
+
+                <p className="text-sm text-gray-400 mb-4">
+                  {item.desc}
                 </p>
-              </div>
-              <div className="flex justify-between mt-7">
-                <div className="">
-                  <p className="text-16 font-bold text-white mb-0 leading-none">
-                    {/*{item.price}*/}
-                  </p>
+
+                {/* Features */}
+                <div className="flex flex-wrap justify-center gap-2 mb-4">
+                  {item.features.map((feature, i) => (
+                    <span
+                      key={i}
+                      className="text-xs bg-primary bg-opacity-20 
+                      text-primary px-3 py-1 rounded-full"
+                    >
+                      {feature}
+                    </span>
+                  ))}
                 </div>
-                <div className="">
-                  <span className="text-error text-xs">{/*{item.mark}*/}</span>
-                </div>
+
+                {/* Button */}
+                <button
+                  className="mt-2 px-5 py-2 text-sm rounded-full
+                  bg-primary text-white hover:bg-opacity-80 transition"
+                >
+                  Get Started
+                </button>
+
               </div>
+
             </div>
           </div>
         ))}
