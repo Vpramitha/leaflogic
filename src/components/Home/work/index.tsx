@@ -22,27 +22,27 @@ const Work = () => {
 
   const services = [
     {
-      icon: "/images/icons/icon-consulting.svg",
+      icon: "/images/icons/dollar-coin-50.png",
       text: "Affordable Pricing",
     },
     {
-      icon: "/images/icons/icon-blockchain.svg",
+      icon: "/images/icons/delivery-time-50.png",
       text: "On-Time Delivery",
     },
     {
-      icon: "/images/icons/icon-Services.svg",
+      icon: "/images/icons/icons8-code-50.png",
       text: "Clean & Secure Code",
     },
     {
-      icon: "/images/icons/icon-Services.svg",
+      icon: "/images/icons/icons8-modern-technologies-50.png",
       text: "Modern Technologies",
     },
     {
-      icon: "/images/icons/icon-Services.svg",
+      icon: "/images/icons/icons8-client-50.png",
       text: "Client-Focused Approach",
     },
     {
-      icon: "/images/icons/icon-Services.svg",
+      icon: "/images/icons/icons8-support-50.png",
       text: "Post-Launch Support",
     },  
   ];

@@ -8,7 +8,7 @@ import Logo from "../Header/Logo";
 
 const Footer: FC = () => {
   return (
-    <footer className="pt-16 bg-darkmode">
+    <footer className="pt-16 bg-darkmode" id="contact">
       <div className="container mx-auto lg:max-w-screen-xl md:max-w-screen-md px-4">
         <div className="grid grid-cols-1 sm:grid-cols-12 lg:gap-20 md:gap-6 sm:gap-12 gap-6  pb-16">
           <div className="lg:col-span-4 md:col-span-6 col-span-6">
@@ -40,13 +40,11 @@ const Footer: FC = () => {
               </Link>
             </div>
             <h3 className="text-white text-24 font-medium sm:mt-20 mt-12">
-              2025 Copright | Crypgo
+              2025 Copright | Leaf Logic
             </h3>
-            <h3 className="text-white text-24 font-medium sm:mt-20 mt-12">
-              Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
-            </h3>
+            
           </div>
-          <div className="lg:col-span-2 md:col-span-3 col-span-6">
+          <div className="lg:col-span-4 md:col-span-4 col-span-6">
             <h4 className="text-white mb-4 font-medium text-24">Links</h4>
             <ul>
               {headerData.map((item, index) => (
@@ -61,43 +59,64 @@ const Footer: FC = () => {
               ))}
             </ul>
           </div>
-          <div className="lg:col-span-2 md:col-span-3 col-span-6">
-            <h4 className="text-white mb-4 font-medium text-24">Information</h4>
-            <ul>
-              {footerlabels.map((item, index) => (
-                <li key={index} className="pb-4">
-                  <Link
-                    href={item.herf}
-                    className="text-white hover:text-primary text-17"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="lg:col-span-4 md:col-span-4 col-span-6">
-            <h3 className="text-white text-24 font-medium">Subscribe</h3>
-            <p className="text-muted text-opacity-60 text-18 mt-5">
-              Subscribe to get the latest
-              <br /> news form us
-            </p>
-            <div className="relative lg:w-80%">
-              <input
-                type="email"
-                name="mail"
-                id="mail"
-                placeholder="Enter Email"
-                className="bg-transparent border border-dark_border border-opacity-60 py-4 text-white rounded-lg w-full mt-6 px-6"
-              />
-              <Icon
-                icon="tabler:send"
-                width="24"
-                height="24"
-                className="text-primary absolute right-7 bottom-4"
-              />
-            </div>
-          </div>
+          
+<div className="lg:col-span-4 md:col-span-4 col-span-6">
+  
+  <h3 className="text-white text-24 font-medium">
+    Contact Us
+  </h3>
+
+  <p className="text-muted text-opacity-60 text-18 mt-5">
+    Get in touch with us anytime
+  </p>
+
+  <div className="flex flex-col gap-4 mt-6">
+
+    {/* Email */}
+    <div className="flex items-center gap-3">
+      <Icon
+        icon="mdi:email-outline"
+        width="22"
+        height="22"
+        className="text-primary"
+      />
+      <span className="text-white text-16">
+        info@yourcompany.com
+      </span>
+    </div>
+
+    {/* Phone */}
+    <div className="flex items-center gap-3">
+      <Icon
+        icon="mdi:phone-outline"
+        width="22"
+        height="22"
+        className="text-primary"
+      />
+      <span className="text-white text-16">
+        +94 77 123 4567
+      </span>
+    </div>
+
+    {/* Address */}
+    <div className="flex items-start gap-3">
+      <Icon
+        icon="mdi:map-marker-outline"
+        width="22"
+        height="22"
+        className="text-primary mt-1"
+      />
+      <span className="text-white text-16 leading-relaxed">
+        No 25, Main Street,<br />
+        Colombo 07,<br />
+        Sri Lanka
+      </span>
+    </div>
+
+  </div>
+
+</div>
+
         </div>
       </div>
     </footer>

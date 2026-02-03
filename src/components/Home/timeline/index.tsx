@@ -15,8 +15,8 @@ const TimeLine = () => {
     transition: { duration: 0.6, delay: 0.4 },
   };
   return (
-    <section className="md:pt-40 pt-9" id="development">
-      <div className="container mx-auto lg:max-w-screen-xl md:max-w-screen-md lg:px-16 px-4">
+    <section className="md:pt-10 pt-9" id="timeline">
+      <div className="container mx-auto lg:max-w-screen-xl md:max-w-screen-md lg:px-8 px-4">
         <div className="text-center">
           <motion.div
             whileInView={{ y: 0, opacity: 1 }}
@@ -39,10 +39,10 @@ const TimeLine = () => {
             <div className="md:block hidden relative">
               <div>
                 <Image
-                  src= {`${getImagePrefix()}images/timeline/img-timeline.png`} 
+                  src= {`${getImagePrefix()}images/timeline/system.png`} 
                   alt="image"
-                  width={1220}
-                  height={1000}
+                  width={900}
+                  height={900}
                   className="w-80% mx-auto"
                 />
               </div>

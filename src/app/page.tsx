@@ -17,9 +17,9 @@ export default function Home() {
       <Hero />
       <Work />
       <TimeLine />
-      <Platform />
-      <Portfolio />
-      <Upgrade />
+      {/*<Platform />*/}
+      {/*<Portfolio />*/}
+      {/*<Upgrade />*/}
       <Perks />
     </main>
   );

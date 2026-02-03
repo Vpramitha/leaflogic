@@ -34,7 +34,7 @@ const CardSlider = () => {
   };
 
   return (
-    <div className="mt-20">
+    <div className="mt-0" id="services">
 
       {/* Section Heading */}
       <div className="text-center mb-10">
@@ -58,14 +58,15 @@ const CardSlider = () => {
               hover:shadow-2xl hover:border-primary"
             >
 
-              {/* Icon */}
-              <div className="flex justify-center mb-4">
-                <div className={`${item.background} ${item.padding} rounded-full`}>
+              {/* Large Image */}
+              <div className="flex justify-center mb-5">
+                <div className="w-[80%] overflow-hidden rounded-xl">
                   <Image
                     src={`${getImagePrefix()}${item.icon}`}
                     alt={item.title}
-                    width={item.width}
-                    height={item.height}
+                    width={500}
+                    height={300}
+                    className="w-full h-auto object-cover"
                   />
                 </div>
               </div>
@@ -77,30 +78,9 @@ const CardSlider = () => {
                   {item.title}
                 </h3>
 
-                <p className="text-sm text-gray-400 mb-4">
+                <p className="text-sm text-gray-400">
                   {item.desc}
                 </p>
-
-                {/* Features */}
-                <div className="flex flex-wrap justify-center gap-2 mb-4">
-                  {item.features.map((feature, i) => (
-                    <span
-                      key={i}
-                      className="text-xs bg-primary bg-opacity-20 
-                      text-primary px-3 py-1 rounded-full"
-                    >
-                      {feature}
-                    </span>
-                  ))}
-                </div>
-
-                {/* Button */}
-                <button
-                  className="mt-2 px-5 py-2 text-sm rounded-full
-                  bg-primary text-white hover:bg-opacity-80 transition"
-                >
-                  Get Started
-                </button>
 
               </div>
 
@@ -108,6 +88,7 @@ const CardSlider = () => {
           </div>
         ))}
       </Slider>
+
     </div>
   );
 };
