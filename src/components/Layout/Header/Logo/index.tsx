@@ -6,7 +6,7 @@ const Logo: React.FC = () => {
   return (
     <Link href="/">
       <Image
-        src={`${getImagePrefix()}images/logo/logo 1.jpeg`}
+        src={`${getImagePrefix()}images/logo/leaf_logic.png`}
         alt="logo"
         width={60}
         height={20}

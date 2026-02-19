@@ -48,18 +48,18 @@ const Work = () => {
   ];
 
   return (
-    <section className="md:pt-28" id="work">
-      <div className="container mx-auto lg:max-w-screen-xl px-4">
+    <section className="md:pt-20 pb-20" id="work">
+      <div className="container mx-auto lg:max-w-screen-xl px-0">
         <div ref={ref} className="grid grid-cols-12 items-center">
           <motion.div
             {...bottomAnimation}
             className="lg:col-span-7 col-span-12"
           >
-            <p className="sm:text-28 text-18 text-white">
+            <p className="sm:text-28 text-18 text-white mb-5">
               Why Work With <span className="text-primary">us ?</span>
             </p>
             <h2 className="sm:text-40 text-30 text-white lg:w-full md:w-70% font-medium">
-              We don't just build websites—we grow your digital ecosystem with precision engineering and natural elegance.
+              We focus on practical, reliable, and scalable solutions. Our approach combines clean development, modern technologies, and strong communication to ensure your project succeeds.
             </h2>
             <div className="grid md:grid-cols-2 gap-7 mt-11">
               {services.map((service, index) => (

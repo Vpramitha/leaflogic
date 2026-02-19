@@ -63,10 +63,10 @@ const Hero = () => {
       className="relative md:pt-40 md:pb-5 py-20 overflow-hidden z-1"
       id="main-banner"
     >
-      <div className="container mx-auto lg:max-w-screen-xl px-4">
+      <div className="container mx-auto lg:max-w-screen-xl">
         <div className="grid grid-cols-12">
           <motion.div {...leftAnimation} className="lg:col-span-5 col-span-12">
-            <div className="flex gap-6 items-center lg:justify-start justify-center mb-5 mt-24">
+            <div className="flex gap-6 items-center lg:justify-start justify-center mb-5 mt-2">
               <Image
                 src= {`images/icons/icon-bag.svg`}
                 alt="icon"
@@ -128,6 +128,10 @@ const Hero = () => {
             </div>
           </motion.div>
         </div>
+       <h2 className="sm:text-40 text-30 text-white lg:w-full md:w-70% font-medium mb-20 text-center">
+              We design and develop modern websites, WordPress solutions, and custom web systems to help businesses grow online.
+            </h2>
+        
         <CardSlider />
       </div>
       <div className="absolute w-50 h-50 bg-gradient-to-bl from-tealGreen from-50% to-charcoalGray to-60% blur-400 rounded-full -top-64 -right-14 -z-1"></div>

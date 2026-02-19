@@ -19,7 +19,7 @@ export const pricedeta: {
 }[] = [
   {
     title: "Business Websites",
-    desc: "Professional and responsive websites for strong brand presence.",
+    desc: /*"Professional and responsive websites for strong brand presence."*/"Professional websites designed to represent your brand and generate customer inquiries.",
     features: ["Corporate Sites", "Landing Pages", "SEO Friendly"],
     icon: "/images/hero/services/business_web.jpg",
     background: "bg-warning bg-opacity-20",
@@ -29,7 +29,7 @@ export const pricedeta: {
   },
   {
     title: "Portfolio Websites",
-    desc: "Modern portfolios for individuals and professionals.",
+    desc: /*"Modern portfolios for individuals and professionals."*/"Modern portfolio websites for professionals, freelancers, and creatives.",
     features: ["Personal Branding", "Responsive Design", "Fast Loading"],
     icon: "/images/hero/services/portfolio_sites.jpg",
     background: "bg-light_grey",
@@ -39,7 +39,7 @@ export const pricedeta: {
   },
   {
     title: "WordPress Development",
-    desc: "High performance WordPress solutions with easy management.",
+    desc: /*"High performance WordPress solutions with easy management."*/"Fast, secure, and easy-to-manage WordPress websites customized for your business.",
     features: ["Theme Customization", "Plugin Integration", "Security"],
     icon: "/images/hero/services/wordpress_solutions.png",
     background: "bg-warning bg-opacity-20",
@@ -49,7 +49,7 @@ export const pricedeta: {
   },
   {
     title: "Custom Web Solutions",
-    desc: "Tailor-made web systems for business workflows.",
+    desc: /*"Tailor-made web systems for business workflows."*/"Tailor-made web applications built to match your business workflows and requirements.",
     features: ["Admin Panels", "Booking Systems", "ERP / CRM"],
     icon: "/images/hero/services/custom_web_solutions.jpg",
     background: "bg-light_grey",
@@ -69,7 +69,7 @@ export const pricedeta: {
   },
   {
     title: "E-Commerce Solutions",
-    desc: "Secure online stores for digital sales growth.",
+    desc: /*"Secure online stores for digital sales growth."*/"Secure and scalable online stores with payment integration and inventory management.",
     features: ["Payment Gateway", "Order Tracking", "WooCommerce"],
     icon: "/images/hero/services/E-Commerce-Solutions.jpg",
     background: "bg-light_grey",
@@ -110,20 +110,20 @@ export const perksData: {
 }[] = [
   {
     icon: "/images/perks/icon-support.svg",
-    title: "24/7 Support",
-    text: "Need help? Get your requests solved quickly via support team.",
+    title: "Support",
+    text: "We provide maintenance, updates, and technical support after deployment.",
     space: "lg:mt-8",
   },
   {
     icon: "/images/perks/icon-community.svg",
-    title: "Community",
-    text: "Join the conversations on our worldwide OKEx communities",
+    title: "Consultation",
+    text: "We help businesses plan and choose the right technology before development begins.",
     space: "lg:mt-14",
   },
   {
     icon: "/images/perks/icon-academy.svg",
-    title: "Academy",
-    text: "Learn blockchain and<br /> crypto for free.",
+    title: "Scalability",
+    text: "We design systems that can grow with your business, handling increased users, data, and traffic without affecting performance.",
     space: "lg:mt-4",
   },
 ];
